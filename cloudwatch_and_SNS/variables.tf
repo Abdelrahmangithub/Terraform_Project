@@ -1,0 +1,14 @@
+#variable "name" {
+ # description = "Prefix name for resources"
+  #type        = string
+#}
+
+variable "sns_topic_name" {
+  description = "SNS topic name"
+  type        = string
+}
+
+variable "email" {
+  description = "Email for SNS subscription"
+  type        = string
+}
